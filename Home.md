@@ -1,0 +1,2 @@
+Selamat Datang di Machine Learning Notes.
+Disini saya akan membagikan catatan saya selama kegiatan perkuliahan mata kuliah pilihan Machine Learning.
