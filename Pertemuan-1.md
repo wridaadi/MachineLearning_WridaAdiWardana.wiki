@@ -5,6 +5,6 @@
 
 * Nama : Wrida Adi Wardana
 * NIM : 150411100052
-
+[Home](https://github.com/wridaadi/MachineLearning_WridaAdiWardana/wiki)
 
 
