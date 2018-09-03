@@ -1,5 +1,4 @@
-# 1st Meeting
-## About Class
+# About Class
 
 * Mata Kuliah Pilihan : Machine Learning
 * Dosen Pengampu : Dr. Indah Agustien Siradjuddin, S.Kom, M.Kom.
