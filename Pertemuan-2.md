@@ -35,5 +35,7 @@ Regresi Linear merupakan model yang mengasumsikan relasi antara input variabel (
 * _Multivariate Regression_, jika terdapat lebih dari satu fitur atau lebih dari satu dimensi pada data. Regresi yang dihasilkan disebut hyperplane. Bentuk model Multivariate regression adalah sebagai berikut:
 ![multivariate regression](http://i1043.photobucket.com/albums/b433/Wrida_Adi_Wardana/male2_zpsamcphy0b.jpg)
 > _Penjelasan:_ _f(x;w)_ atau _y_ adalah output, _x_ adalah input/fitur/atribut, _w_ adalah coefficients, dan _w0_ adalah intercept
+> ### Implementasi - Simple Linear Regression
+> ### Implementasi - Multivariate Regression
 
 [Home](https://github.com/wridaadi/MachineLearning_WridaAdiWardana/wiki)
